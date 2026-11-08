@@ -8,6 +8,8 @@ Inaccurate Piano MIDI lets a connected MIDI keyboard or pedals control the video
 
 ![The extension popup beside a piano practice video](store-assets/screenshot-1280x800.png)
 
+**See it in action**
+
 [![Watch the Inaccurate Piano MIDI video tutorial](https://img.youtube.com/vi/DU8FnSDe-7U/mqdefault.jpg)](https://www.youtube.com/watch?v=DU8FnSDe-7U)
 
 ## Cue and play while practicing
